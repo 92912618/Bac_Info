@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="420" viewBox="0 0 1600 420">
+<defs>
+ <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8761d6" stop-opacity=".22"/><stop offset=".55" stop-color="#38bdf8" stop-opacity=".08"/><stop offset="1" stop-color="#a78bfa" stop-opacity=".18"/></linearGradient>
+ <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#8761d6" stroke-opacity=".13" stroke-width="1"/></pattern>
+ <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1600" height="420" fill="url(#g)"/><rect width="1600" height="420" fill="url(#grid)" opacity=".85"/>
+<g fill="none" stroke="#8761d6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity=".65" filter="url(#glow)"><path d="M850 295 C970 285 980 100 1120 120 S1300 280 1450 70"/><path d="M1010 255 L1320 100" stroke-dasharray="10 9"/><circle cx="1120" cy="120" r="10" fill="#8761d6"/></g>
+<g fill="#8761d6" opacity=".23" font-family="Georgia,serif">
+ <text x="95" y="110" font-size="52">f′(a)  •  ∫ f(x) dx</text><text x="120" y="365" font-size="33">Dérivation · Primitives</text>
+ <text x="1370" y="115" font-size="70">f(x)</text>
+</g>
+<g fill="none" stroke="#ffffff" stroke-opacity=".24" stroke-width="2"><path d="M0 365 Q330 315 650 365 T1280 350 T1600 360"/><circle cx="1510" cy="315" r="48"/><circle cx="1510" cy="315" r="19"/></g>
+</svg>
